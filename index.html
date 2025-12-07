@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Perencanaan Keuangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Perencanaan Keuangan</h1>
+    </header>
+
+    <main>
+        <section id="input-section">
+            <select id="tipe-data">
+                <option value="Pemasukan">Pemasukan</option>
+                <option value="Pengeluaran">Pengeluaran</option>
+            </select>
+            <input type="number" id="jumlah" placeholder="Jumlah (Rp)" required>
+            <input type="text" id="keterangan" placeholder="Keterangan" required>
+            <button id="tambah-data">Tambah Data</button>
+        </section>
+
+        <hr>
+
+        <section id="summary-section">
+            <h2>Ringkasan Keuangan</h2>
+            <div id="summary-boxes">
+                <div class="summary-box">
+                    <h3>Total Pemasukan</h3>
+                    <p id="total-pemasukan">Rp 0</p>
+                </div>
+                <div class="summary-box">
+                    <h3>Total Pengeluaran</h3>
+                    <p id="total-pengeluaran">Rp 0</p>
+                </div>
+                <div class="summary-box">
+                    <h3>Saldo Akhir</h3>
+                    <p id="saldo-akhir">Rp 0</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="data-keuangan-section">
+            <h2>Data Keuangan</h2>
+            <table id="data-tabel">
+                <thead>
+                    <tr>
+                        <th>Tipe</th>
+                        <th>Kategori</th>
+                        <th>Jumlah (Rp)</th>
+                        <th>Keterangan</th>
+                        <th>Aksi</th> </tr>
+                </thead>
+                <tbody id="data-list">
+                    <tr>
+                        <td colspan="5" style="text-align: center;">Belum ada data.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="file-management">
+            <button id="ekspor-excel">Ekspor Excel</button>
+            <input type="file" id="pilih-file">
+        </section>
+    </main>
+
+    </body>
+</html>

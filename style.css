@@ -1,0 +1,157 @@
+/* Styling Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9; /* Latar belakang abu-abu muda */
+    color: #333;
+}
+
+header {
+    background-color: #ff5eaf; /* Warna hijau untuk header */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-weight: 300;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Bagian Input */
+#input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #fc9898;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+}
+
+#input-section select,
+#input-section input[type="number"],
+#input-section input[type="text"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1;
+}
+
+#tambah-data {
+    padding: 10px 15px;
+    background-color: #679fdb; /* Warna biru */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#tambah-data:hover {
+    background-color: #a186d4;
+}
+
+/* Bagian Ringkasan Keuangan (Kotak Rapi) */
+#summary-boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.summary-box {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.summary-box:nth-child(1) { /* Pemasukan */
+    background-color: #e6ffed;
+    border: 1px solid #ff578f;
+}
+
+.summary-box:nth-child(2) { /* Pengeluaran */
+    background-color: #ffe6e6;
+    border: 1px solid #ff2fd2;
+}
+
+.summary-box:nth-child(3) { /* Saldo Akhir */
+    background-color: #e6f7ff;
+    border: 1px solid #2196F3;
+}
+
+.summary-box h3 {
+    margin-top: 0;
+    font-size: 1em;
+    color: #555;
+}
+
+.summary-box p {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* Bagian Tabel Data Keuangan */
+#data-tabel {
+    width: 100%;
+    border-collapse: collapse; /* Garis tabel menyatu */
+    margin-top: 15px;
+}
+
+#data-tabel th, #data-tabel td {
+    border: 1px solid #ddd; /* Garis kotak untuk tabel */
+    padding: 12px;
+    text-align: left;
+}
+
+#data-tabel th {
+    background-color: #fd4c69;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#data-tabel tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Warna selang-seling */
+}
+
+#data-tabel tbody tr:hover {
+    background-color: #f1f1f1; /* Efek hover */
+}
+
+/* Bagian File Management */
+#file-management {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#ekspor-excel {
+    padding: 10px 15px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#ekspor-excel:hover {
+    background-color: #0b7dda;
+}
